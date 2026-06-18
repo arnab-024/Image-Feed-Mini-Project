@@ -1,0 +1,78 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html, body, #root {
+    height: 100%;
+    width: 100%;
+}
+html {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.create-post {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background-color: #f0f2f5;
+}
+.create-post form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+.create-post input, .create-post textarea {
+    width: 300px;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.create-post button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.create-post h1 {
+    margin-bottom: 10px;
+}
+.feed-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    height: 100%;
+    width: 100%;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+.post-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+.post-card p {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.post-card img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
