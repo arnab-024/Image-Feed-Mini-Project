@@ -1,5 +1,6 @@
 import React from "react";
 import axios from "axios";
+import { Trash } from 'lucide-react';
 
 const Feed = () => {
   const [posts, setPosts] = React.useState([
@@ -29,6 +30,13 @@ const Feed = () => {
           <div className="post-card" key={post._id}>
             <img src={post.Image} alt={post.Caption} />
             <p>{post.Caption}</p>
+            <button onClick={() => {
+              axios.delete("http://localhost:3000/posts/" + post._id);
+              setPosts(posts.filter(p => p._id !== post._id));
+              navigate("/feed");
+            }}>
+              <Trash />
+            </button>
           </div>
         ))
       ) : (

@@ -32,4 +32,20 @@ app.get("/posts", async (req, res) => {
     });
 });
 
+app.delete("/posts/:id", async (req, res) => {
+    const postId = req.params.id;
+    try {
+        const deletePost = await PostModel.findByIdAndDelete(postId);
+        return res.status(200).json({
+            message: "Post deleted successfully",
+        });
+    } catch (error) {
+        console.error("Error deleting post:", error);
+        return res.status(500).json({
+            message: "Error deleting post",
+            error: error.message
+        });
+    }
+});
+
 module.exports = app;
